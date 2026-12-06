@@ -24,15 +24,8 @@ classifiers = [
   "Topic :: Utilities",
   "Topic :: System :: Shells",
 ]
-packages = [
-  { include = "*", from = "src" },
-]
-include = [
-  { path = "tests", format = "sdist" },
-]
 readme = 'README.md'
 keywords = []
-homepage = "https://gp-libs.git-pull.com"
 dependencies = [
   "myst_parser",
   "docutils>=0.20",
@@ -40,10 +33,11 @@ dependencies = [
 ]
 
 [project.urls]
-"Bug Tracker" = "https://github.com/git-pull/gp-libs/issues"
+Homepage = "https://gp-libs.git-pull.com"
 Documentation = "https://gp-libs.git-pull.com"
 Repository = "https://github.com/git-pull/gp-libs"
-Changes = "https://github.com/git-pull/gp-libs/blob/master/CHANGES"
+Changelog = "https://gp-libs.git-pull.com/history.html"
+Issues = "https://github.com/git-pull/gp-libs/issues"
 
 [dependency-groups]
 dev = [
@@ -145,7 +139,6 @@ files = [
   "src/",
   "tests/",
 ]
-
 
 [tool.ruff]
 target-version = "py311"
